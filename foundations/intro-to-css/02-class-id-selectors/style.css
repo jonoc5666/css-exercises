@@ -3,4 +3,7 @@
     font-family: "Verdana", DejaVu Sans, sans-serif;
 }
 
-/* Add CSS Styling */
+.second {
+    color: blue;
+    font-size: 36px;
+}
