@@ -1,7 +1,6 @@
 .black-btn {
-    color: hsl(0, 100, 100);
+    color: hsl(0, 100%, 100%);
     background-color: #000;
-    font-weight: bold;
 }
 
 .yellow-btn {
