@@ -2,19 +2,10 @@ body {
   font-family: Arial, Helvetica, sans-serif;
 }
 
-.para,
-.small-para {
+.para {
+  font-size: 28px;
   color: hsl(0, 0%, 0%);
   font-weight: 800;
-}
-
-.small-para {
-  font-size: 14px;
-  font-weight: 800;
-}
-
-.para {
-  font-size: 22px;
 }
 
 #confirm-button.confirm {
@@ -29,7 +20,8 @@ body {
   font-size: 20px;
 }
 
-.child {
+div.text.child,
+p.para.small-para {
   color: rgb(0, 0, 0);
   font-weight: 800;
   font-size: 14px;
