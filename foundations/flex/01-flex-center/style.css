@@ -4,7 +4,16 @@
   width: 400px;
   height: 300px;
   display: flex;
+  justify-content: center;
 }
+
+/* 
+
+display: flex, jsutify-content & align items
+
+all need to be applied to the parent container, as these styles are used to control the positioning of child elements
+
+*/
 
 .box {
   background: palevioletred;
@@ -13,6 +22,7 @@
   border: 6px solid maroon;
   width: 80px;
   height: 80px;
-  justify-content: space-around;
   align-self: center;
+  align-content: center;
+  /* align-items: center should be used in this instance */
 }
