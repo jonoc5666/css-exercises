@@ -4,7 +4,11 @@
   width: 400px;
   height: 300px;
   display: flex;
+  /* or grid */
   justify-content: center;
+  /* Aligns children along the main axis */
+  align-content: center;
+  /* Aligns children along the cross axis */
 }
 
 /* 
@@ -23,6 +27,5 @@ all need to be applied to the parent container, as these styles are used to cont
   width: 80px;
   height: 80px;
   align-self: center;
-  align-content: center;
-  /* align-items: center should be used in this instance */
+  /* Overrides the parent rule for just this child */
 }
