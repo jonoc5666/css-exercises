@@ -51,3 +51,7 @@ a {
 .left-links {
   justify-content: start;
 }
+
+.right-links {
+  justify-content: end;
+}
