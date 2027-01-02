@@ -16,6 +16,7 @@ body {
   flex-direction: row;
   justify-content: center;
   padding: 8px;
+  margin: 8px;
 }
 
 .logo {
