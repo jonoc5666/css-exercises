@@ -36,3 +36,8 @@ a {
   display: flex;
   flex-direction: row;
 }
+
+.left-links,
+.right-links ul {
+  align-self: center;
+}
