@@ -3,6 +3,7 @@
   background: papayawhip;
   display: flex;
   flex-direction: row;
+  width: 100%;
 }
 
 .logo {
@@ -27,5 +28,9 @@ a {
 }
 
 .left-links {
+  display: flex;
+}
+
+.right-links {
   display: flex;
 }
