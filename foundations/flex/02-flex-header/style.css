@@ -45,10 +45,5 @@ a {
 .right-links {
   width: 100%;
   display: flex;
-  flex-direction: row;
-}
-
-.left-links ul,
-.right-links ul {
-  align-self: center;
+  align-items: center;
 }
