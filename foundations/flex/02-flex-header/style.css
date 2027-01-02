@@ -55,3 +55,8 @@ a {
 .right-links {
   justify-content: end;
 }
+
+.left-links ul,
+.right-links ul {
+  gap: 1em;
+}
