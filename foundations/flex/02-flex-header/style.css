@@ -1,9 +1,13 @@
+/* Wrong - applying a universal selector can be troublesome if you do not understand how the properties will affect your page - not required, but the 100% width on the '.header' <div> caused you complication */
+/* and is the reason you resorted to this work-around, and it still didn't fix the problem */
 * {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
 }
 
+/* Wrong - applying anything to the body was not required at all, but the 100% width on the '.header' <div> caused you complication */
+/* and is the reason you resorted to this work-around, and it still didn't fix the problem */
 body {
   margin: 0 auto;
 }
@@ -12,11 +16,17 @@ body {
   font-family: monospace;
   background: papayawhip;
   width: 100%;
+  /* Here is where you went wrong! - applying an unecessary 100% width. This stretched the '.header' <div> to the far right of the screen viewport, causing trouble */
   display: flex;
+  /* Correct */
   flex-direction: row;
+  /* Wrong - flex-direction not required */
   justify-content: center;
+  /* Wrong - the correct value was space-between! */
   padding: 8px;
+  /* Wrong - not required */
   margin: 8px;
+  /* Wrong - not required */
 }
 
 .logo {
@@ -31,6 +41,7 @@ ul {
   /* this removes the dots on the list items*/
   list-style-type: none;
   display: flex;
+  /* Correct - the un-ordered list is required to be a flex element */
 }
 
 a {
@@ -41,6 +52,7 @@ a {
   text-decoration: none;
 }
 
+/* Wrong - you never needed to target the individual <div> elements */
 .left-links,
 .right-links {
   width: 100%;
@@ -48,15 +60,35 @@ a {
   align-items: center;
 }
 
+/* Wrong - you never needed to target this '.left-links <div> element */
 .left-links {
   justify-content: start;
 }
 
+/* Wrong - you never needed to target this '.right-links <div> element */
 .right-links {
   justify-content: end;
 }
 
+/* Wrong - you never needed to target the individual <ul> elements */
 .left-links ul,
 .right-links ul {
   gap: 1em;
 }
+
+/* SOLUTION -- I over-complicated this assignment!
+
+.header {
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+ul {
+  display: flex;
+  margin: 0;
+  padding: 0;
+  gap: 8px;
+}
+  */
