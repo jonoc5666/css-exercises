@@ -37,7 +37,7 @@ a {
   flex-direction: row;
 }
 
-.left-links,
+.left-links ul,
 .right-links ul {
   align-self: center;
 }
